@@ -1,0 +1,246 @@
+Build a modern, minimal, fully offline productivity mobile app called “FocusFlow”.
+The app must work 100% offline with local storage only (no backend, no cloud, no ads). It should be fast, clean, and optimized for performance.
+
+🎯 Core Purpose
+An all-in-one productivity app that combines:
+
+
+Task Management
+
+
+Habit Tracking
+
+
+Goal Tracking
+
+
+Notes
+
+
+Calendar
+
+
+Pomodoro Timer
+
+
+Personal Analytics Dashboard
+
+
+
+📱 Main Features
+1️⃣ Task Management
+
+
+Create, edit, delete tasks
+
+
+Add deadline (date + time)
+
+
+Priority levels (High, Medium, Low)
+
+
+Categories/tags (Work, Study, Fitness, Personal, Faith, etc.)
+
+
+Subtasks checklist
+
+
+Recurring tasks (daily, weekly, monthly)
+
+
+Offline notifications/reminders
+
+
+Drag & drop reorder
+
+
+Swipe to complete
+
+
+
+2️⃣ Habit Tracker
+
+
+Create daily/weekly habits
+
+
+Streak counter
+
+
+Progress calendar view
+
+
+Weekly/monthly statistics
+
+
+Completion percentage
+
+
+Visual progress circles
+
+
+
+3️⃣ Goals System
+
+
+Short-term and long-term goals
+
+
+Break goals into smaller tasks
+
+
+Progress bar (% completion)
+
+
+Milestones tracking
+
+
+Deadline per goal
+
+
+
+4️⃣ Notes Section
+
+
+Simple text notes
+
+
+Checklist notes
+
+
+Edit & delete notes
+
+
+Search functionality
+
+
+Organized by folders or tags
+
+
+
+5️⃣ Calendar View
+
+
+Monthly calendar
+
+
+Show tasks per day
+
+
+Tap on a date to see details
+
+
+Drag tasks between days
+
+
+
+6️⃣ Pomodoro Focus Mode
+
+
+25 min focus / 5 min break (customizable)
+
+
+Session counter
+
+
+Daily focus time stats
+
+
+Clean distraction-free UI
+
+
+
+7️⃣ Analytics Dashboard
+
+
+Tasks completed today
+
+
+Weekly productivity chart
+
+
+Habit streak overview
+
+
+Time focused (Pomodoro stats)
+
+
+Goal completion rate
+
+
+
+🎨 Design Requirements
+
+
+Modern minimal UI
+
+
+Smooth animations
+
+
+Dark mode & Light mode
+
+
+Clean typography
+
+
+Soft shadows and rounded corners
+
+
+Responsive layout
+
+
+Simple onboarding screen
+
+
+
+🔒 Privacy & Storage
+
+
+Store all data locally
+
+
+No login required
+
+
+No internet dependency
+
+
+Optional local backup/export file
+
+
+
+⚙️ Technical Requirements
+
+
+Optimized performance
+
+
+Modular clean code structure
+
+
+Scalable architecture
+
+
+Easy to upgrade to cloud version in future
+
+
+Cross-platform ready
+
+
+
+If you want, I can also give you:
+
+
+🚀 A more advanced SaaS-level prompt
+
+
+💰 A version designed to monetize
+
+
+🎨 A UI-focused design prompt
+
+
+📦 A simplified MVP version for faster launch
+

@@ -1,0 +1,68 @@
+const Colors = {
+  light: {
+    primary: '#0D9488',
+    primaryLight: '#5EEAD4',
+    primaryDark: '#0F766E',
+    accent: '#F59E0B',
+    accentLight: '#FCD34D',
+    background: '#F8FAFC',
+    surface: '#FFFFFF',
+    surfaceSecondary: '#F1F5F9',
+    text: '#0F172A',
+    textSecondary: '#64748B',
+    textTertiary: '#94A3B8',
+    border: '#E2E8F0',
+    borderLight: '#F1F5F9',
+    success: '#10B981',
+    error: '#EF4444',
+    warning: '#F59E0B',
+    tint: '#0D9488',
+    tabIconDefault: '#94A3B8',
+    tabIconSelected: '#0D9488',
+    priorityHigh: '#EF4444',
+    priorityMedium: '#F59E0B',
+    priorityLow: '#3B82F6',
+    categoryWork: '#6366F1',
+    categoryStudy: '#8B5CF6',
+    categoryFitness: '#10B981',
+    categoryPersonal: '#EC4899',
+    categoryFaith: '#F59E0B',
+  },
+  dark: {
+    primary: '#14B8A6',
+    primaryLight: '#5EEAD4',
+    primaryDark: '#0D9488',
+    accent: '#FBBF24',
+    accentLight: '#FDE68A',
+    background: '#0A0A0A',
+    surface: '#171717',
+    surfaceSecondary: '#1E1E1E',
+    text: '#F8FAFC',
+    textSecondary: '#94A3B8',
+    textTertiary: '#64748B',
+    border: '#262626',
+    borderLight: '#1E1E1E',
+    success: '#34D399',
+    error: '#F87171',
+    warning: '#FBBF24',
+    tint: '#14B8A6',
+    tabIconDefault: '#64748B',
+    tabIconSelected: '#14B8A6',
+    priorityHigh: '#F87171',
+    priorityMedium: '#FBBF24',
+    priorityLow: '#60A5FA',
+    categoryWork: '#818CF8',
+    categoryStudy: '#A78BFA',
+    categoryFitness: '#34D399',
+    categoryPersonal: '#F472B6',
+    categoryFaith: '#FBBF24',
+  },
+};
+
+export default Colors;
+
+export type ThemeColors = typeof Colors.light;
+
+export function useThemeColors(colorScheme: 'light' | 'dark' | null | undefined): ThemeColors {
+  return Colors[colorScheme === 'dark' ? 'dark' : 'light'];
+}
